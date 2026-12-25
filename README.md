@@ -118,6 +118,12 @@ The Power BI dashboard provides an interactive view of product performance, reve
 
 Contributed to project coordination, analytical direction, business insight development, and Power BI dashboard development.
 
+## Dashboard Preview
+
+### Pizza Sales Performance Dashboard
+
+![Pizza Sales Dashboard](./Screenshots/Pizza-Sales-Dashboard.png)
+
 ## Project Author
 
 **Shofas Faith Obadiah**  
